@@ -1,7 +1,7 @@
 import axios from "axios";
 
 // const BASE_URL = "https://task-manager-iota-five-73.vercel.app";
- const BASE_URL = "https://taskclock-three.vercel.app/";
+ const BASE_URL = "https://taskclock-three.vercel.app";
 
 export const fetchTasks = async (token, setTasks) => {
   try {
