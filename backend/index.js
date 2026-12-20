@@ -13,7 +13,7 @@ const app = express();
 
 app.use(express.json());
 const corsOptions = {
-   origin: ['http://localhost:5173', 'https://taskclock-g4hy.vercel.app/login'],
+   origin: ['http://localhost:5173', 'https://taskclock-g4hy.vercel.app'],
   credentials: true
 };
 app.use(cors(corsOptions));
